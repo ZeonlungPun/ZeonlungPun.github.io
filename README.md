@@ -12,9 +12,12 @@ ZeonLung Pun is now an Algorithm Engineer at KingArgroot Compounds Ltd., mainly 
 - B.A.  | Department of Management    |  Liaoning University  遼寧大學  (_June 2021_)
 
 ## 🧑🏻‍💻 Work Experience
-**Algorithm Engineer @ QingDao KingArgroot Compounds Ltd  青島清源化合物有限公司 (_July 2023 - Present_)**
+**Algorithm Engineer @ QingDao Oceanland Smart Agriculture Technology Co., Ltd,  青島清源有限公司 (_July 2023 -March 2025_)**
 - Uncovered the vital features (SNPs) of Genomic datasets
 - Applyed computer vision technology to agriculture
+
+**Algorithm Engineer @ Beijing Zonekey Technology Co., Ltd, 北京中慶有限公司 (_March 2025 -present_)**
+- 
 
 **Machine Learning Algorithm Engineer Intern @ SuZhou Tongyuan Software&Control Technology Co., Ltd.  蘇州同元軟控有限公司   (_March 2023 - May 2023_)**
 - Imitated pytorch to write the company's own deep learning framework
@@ -84,6 +87,9 @@ National University Students Electrical Math Modeling Competition Second Price
 ## 📝 Publications
 1. Pan, Junlong & Li, Weifu & Liu, Liyuan & Jia, Kang & Liu, Tong & Chen, Fen. (2023). Variable Selection Using Deep Variational Information Bottleneck with Drop-Out-One Loss. Applied Sciences. 13. 3008. 10.3390/app13053008. 
 2. Qin Z, Li W, Wang Z, Pan J, Wang Z, Li Z, Wang G, Pan J, Liu F, Huang L, Tan L, Zhang L, Han H, Chen H, Jiang L, High-throughput characterization methods for Ni-based superalloys and phase prediction via deep learning, Journal of Materials Research and Technology, https://doi.org/10.1016/j.jmrt.2022.10.032.
+3. Pun, Z., Tian, X. & Gao, S. A general Seeds-Counting pipeline using deep-learning model. Pattern Anal Applic 27, 92 (2024). https://doi.org/10.1007/s10044-024-01304-w
+4. Zeonlung Pun, Xinyu Tian, Shan Gao, Methodological framework of automatic field-based plot extraction and maize emergence counting using UAV imagery and deep learning, Industrial Crops and Products, Volume 250, 2026, 123820, ISSN 0926-6690. 
+https://doi.org/10.1016/j.indcrop.2026.123820.
 
 
 - [Data Science Blog 1](https://www.zhihu.com/people/ji-cheng-43-99/posts)
