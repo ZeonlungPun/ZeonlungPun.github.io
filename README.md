@@ -15,9 +15,8 @@ ZeonLung Pun is now an Algorithm Engineer at Beijing Zonekey Technology Co., Ltd
 **Algorithm Engineer @ QingDao Oceanland Smart Agriculture Technology Co., Ltd,  青島清源有限公司 (_July 2023 -March 2025_)**
 - Uncovered the vital features (SNPs) of Genomic datasets
 - Applyed computer vision technology to agriculture
-
 **Algorithm Engineer @ Beijing Zonekey Technology Co., Ltd, 北京中慶有限公司 (_March 2025 -present_)**
-- 
+  
 
 **Machine Learning Algorithm Engineer Intern @ SuZhou Tongyuan Software&Control Technology Co., Ltd.  蘇州同元軟控有限公司   (_March 2023 - May 2023_)**
 - Imitated pytorch to write the company's own deep learning framework
