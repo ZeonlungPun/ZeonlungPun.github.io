@@ -5,7 +5,7 @@
 #### Technical Skills: Python, C++, AWS, MATLAB
 
 ## 🔥 Biography
-ZeonLung Pun is now an Algorithm Engineer at KingArgroot Compounds Ltd., mainly responsible for applying the latest machine learning technology in the fields of biology and agriculture. Pun's technical interests include Computer Vision, Operation Research, Variables Selection . I am proficient in object detection and object tracking technology, and is able to use opencv and onnxruntime framework to deploy models in **C++**. 
+ZeonLung Pun is now an Algorithm Engineer at Beijing Zonekey Technology Co., Ltd, mainly responsible for applying the latest machine learning technology in the fields of education. Pun's technical interests include Computer Vision, Operation Research, Variables Selection . I am proficient in object detection and object tracking technology, and is able to use opencv and onnxruntime framework to deploy models in **C++**. 
 
 ## 🎓 Education					       		
 - M.S.  | Department of Mathematics   |  Agricultural University of Central China     華中農業大學 (_June 2023_)	 			        		
