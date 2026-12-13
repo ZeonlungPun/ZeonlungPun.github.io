@@ -1,105 +1,159 @@
-## ZeonLungPun
+# ZeonLung Pun
 
-#### Data Scientist/Algorithm Engineer 
+**Computer Vision & Machine Learning Engineer**
 
-#### Technical Skills: Python, C++, AWS, MATLAB
+**Technical Skills:** Python, C++, PyTorch, OpenCV, YOLO, ONNX Runtime, MATLAB, AWS
 
 ## 🔥 Biography
-ZeonLung Pun is now an Algorithm Engineer at Beijing Zonekey Technology Co., Ltd, mainly responsible for applying the latest machine learning technology in the fields of education. Pun's technical interests include Computer Vision, Operation Research, Variables Selection . I am proficient in object detection and object tracking technology, and is able to use opencv and onnxruntime framework to deploy models in **C++**. 
 
-## 🎓 Education					       		
-- M.S.  | Department of Mathematics   |  Agricultural University of Central China     華中農業大學 (_June 2023_)	 			        		
-- B.A.  | Department of Management    |  Liaoning University  遼寧大學  (_June 2021_)
+I am an Algorithm Engineer at **Beijing Zonekey Technology Co., Ltd.**, where I focus on developing and deploying machine learning and computer vision solutions for smart education.
+
+I hold a Master's degree in Statistics from Huazhong Agricultural University and have over three years of professional experience in applied machine learning and computer vision, particularly in object detection, object tracking, image analysis, and model deployment.
+
+My technical interests include **Computer Vision, Applied Machine Learning, Operations Research, and Variable Selection**. I am also actively exploring **3D Vision, Structure-from-Motion (SfM), Simultaneous Localization and Mapping (SLAM), and 3D Gaussian Splatting (3DGS)**.
+
+I have hands-on experience developing deep learning models and deploying them in practical applications using **Python, C++, OpenCV, and ONNX Runtime**, including edge AI deployment.
+
+## 🎓 Education
+
+- **M.S. in Statistics** | Huazhong Agricultural University, China | *June 2023*
+- **B.A. in Management** | Liaoning University, China | *June 2021*
 
 ## 🧑🏻‍💻 Work Experience
-**Algorithm Engineer @ Beijing Zonekey Technology Co., Ltd, 北京中慶有限公司 (_March 2025 -present_)**
 
-**Algorithm Engineer @ QingDao Oceanland Smart Agriculture Technology Co., Ltd,  青島清源有限公司 (_July 2023 -March 2025_)**
-- Uncovered the vital features (SNPs) of Genomic datasets
-- Applyed computer vision technology to agriculture
-  
-**Machine Learning Algorithm Engineer Intern @ SuZhou Tongyuan Software&Control Technology Co., Ltd.  蘇州同元軟控有限公司   (_March 2023 - May 2023_)**
-- Imitated pytorch to write the company's own deep learning framework
-- Investigated the application of object detection technology in the field of autonomous driving
+**Algorithm Engineer | Beijing Zonekey Technology Co., Ltd.**  
+*March 2025 – Present*
 
+- Develop computer vision algorithms for smart classroom applications.
+- Work on student detection and standing recognition in crowded classroom environments with significant object occlusion.
+- Develop object detection and tracking pipelines using YOLOv8 and SORT.
+- Deploy deep learning models using ONNX Runtime, OpenCV, and C++.
+- Optimize inference pipelines for edge AI devices, including Horizon X3, using hybrid BPU/CPU processing.
+
+**Algorithm Engineer | Qingdao Oceanland Smart Agriculture Technology Co., Ltd.**  
+*July 2023 – March 2025*
+
+- Developed computer vision solutions for agricultural applications, including seed counting, fruit counting, and UAV-based crop monitoring.
+- Applied deep learning and feature selection techniques to genomic datasets.
+- Developed and optimized object detection models for agricultural image analysis.
+
+**Machine Learning Algorithm Engineer Intern | Suzhou Tongyuan Software & Control Technology Co., Ltd.**  
+*March 2023 – May 2023*
+
+- Reimplemented selected deep learning components and PyTorch-related mechanisms to develop an internal deep learning framework.
+- Investigated the application of object detection techniques in autonomous driving.
 
 ## 🛠 Projects
-### Seed counting software based on object detection       基於目標檢測技術的種子計數軟件
 
+### 1. UAV-Based Maize Emergence Counting and Field Plot Extraction
 
-Developed a Seed counting software for company daily use with  **Object detection** technique. The size of input image is 3840x2880.
-- For the seeds of millet which are small relate to the image size, we firstly croped the large-size image into a standard size of **640x640**, and then train a **Yolov8-s model** with error less than **5%**.
-- For the seeds of rice which are long strip, we trained a **Yolov7 oriented model** with error less than **5%**.
-- For the seeds of soybeans, corn, sorghum, cucumbers and wheat,  we trained a **Yolov8-s model**  with error less than **3%**.
+Developed a computer vision pipeline for automatic maize emergence counting and field plot extraction using UAV imagery.
 
-Recognition rate: On a 10th-generation i3 device with a CPU of 1,000 grains/image, millet takes less than **15 seconds**, rice takes less than **3 seconds**, and other crops take less than **2 seconds**.
+- Designed an image-processing and object-detection pipeline for large-scale agricultural field images.
+- Developed methods for automatic field plot extraction and maize emergence counting.
+- Applied deep learning models to improve counting accuracy and support high-throughput crop monitoring.
+- Published the research in *Industrial Crops and Products* (2026).
 
+### 2. Seed Counting Software Based on Object Detection
 
-### Orchard kiwi fruit counting pieline based on YOLOV8 and DeepSORT  基於YOLOV8和DeepSORT模型的果園奇異果計數（產量估計）
+Developed a seed-counting software system for daily use in agricultural research, using object detection models to automatically identify and count seeds from high-resolution images (3840 × 2880).
 
-Developed an orchard kiwi fruit counting pieline  based on YOLOV8 and DeepSORT. The pieline can directly use video to automatically count kiwi fruits in the orchard and estimate yield automatically. Compared with manual counting, the accuracy of this system reaches more than **90%**.
+- **Millet:** Cropped large images into 640 × 640 patches and trained a YOLOv8-s model, achieving a counting error of less than **5%**.
+- **Rice:** Developed a YOLOv7-based oriented object detection model for elongated rice seeds, achieving a counting error of less than **5%**.
+- **Other crops:** Developed YOLOv8-s models for soybean, corn, sorghum, cucumber, and wheat seeds, achieving counting errors of less than **3%**.
 
-### Food classification software based on ResNet-50    基於ResNet-50模型的食物分類軟件
-Developed a Food classification software using ResNet-50 classfication Neural Network. There are 99 kinds of food in total in the dataset and the **Top-5 accuracy** is around **70%**.
-<div align=center>
-<img src="/assets/img/project1.PNG" width="300" height="240">
+**Inference performance:** On a 10th-generation Intel Core i3 CPU, processing 1,000 grains per image takes less than 15 seconds for millet, 3 seconds for rice, and 2 seconds for other crops.
+
+### 3. Orchard Kiwi Fruit Counting Pipeline Based on YOLOv8 and DeepSORT
+
+Developed an automatic fruit-counting pipeline using YOLOv8 and DeepSORT for orchard yield estimation.
+
+- Integrated object detection and multi-object tracking to count kiwi fruits directly from video.
+- Used tracking information to reduce repeated counting of the same fruit.
+- Achieved counting accuracy of over **90%** compared with manual counting.
+
+### 4. Food Classification Software Based on ResNet-50
+
+Developed a food classification application using a ResNet-50 convolutional neural network.
+
+- Trained a classification model on a dataset containing 99 food categories.
+- Achieved approximately **70% Top-5 accuracy**.
+
+<div align="center">
+  <img src="/assets/img/project1.PNG" width="300" alt="Food classification project">
 </div>
 
-### Application of Machine Learning in the field of Genomic Selection   機器學習在全基因組選擇中的應用
-Evaluated feature importance using SHAP algorithm, and the most important 3000 are selected from 9000 independent variables, and these 4000 independent variables are used for modeling. This approach can not only reduce memory consumption and save model training time, but also slightly improve the prediction accuracy of the model.
+### 5. Machine Learning for Genomic Selection
 
- 
+Explored machine learning methods for genomic selection and high-dimensional feature analysis.
 
+- Applied the SHAP algorithm to evaluate feature importance in genomic datasets.
+- Selected informative features to reduce dimensionality.
+- Investigated the effects of feature selection on computational efficiency and prediction performance.
 
-<center class="half">
-<img src="/assets/img/p3.JPG" width=220 height=260>
-<img src="/assets/img/p4.png" width=180 height=240>
-</center>
-
-
-
-
-### Application of optimization algorithms in the field of corn breeding
-
-### Using LangChain and ChatGPT/Gemini to develop a Q&A platform in the field of biotechnology 
-
-## 🎖 Competitions Awards
-The top 30% winner of the American  Mathematical Modeling Competition
-
-The top 13.5% winner of 'Huawei Cup' The 18th China Post-Graduate Mathematical Contest in Modeling
-
-<div align=center>
-<img src="/assets/img/b1.png" width="300" height="240">
+<div align="center">
+  <img src="/assets/img/p3.JPG" width="220" alt="Genomic selection project">
+  <img src="/assets/img/p4.png" width="180" alt="Genomic selection results">
 </div>
 
-National University Students Electrical Math Modeling Competition Second Price
+### 6. Application of Optimization Algorithms in Corn Breeding
 
+Explored the application of optimization algorithms to agricultural breeding problems, with a focus on improving the efficiency of computational workflows.
 
-<div align=center>
-<img src="/assets/img/b2.png" width="300" height="300">
+### 7. Biotechnology Question-Answering Platform
+
+Developed a question-answering platform for biotechnology-related topics using LangChain and large language models, including ChatGPT and Gemini.
+
+## 🎖 Competitions & Awards
+
+- **American Mathematical Modeling Competition:** Top 30%.
+- **Huawei Cup – 18th China Postgraduate Mathematical Contest in Modeling:** Top 13.5%.
+- **National Undergraduate Mathematical Contest in Modeling (Electrical and Mathematical Modeling):** Second Prize.
+
+<div align="center">
+  <img src="/assets/img/b1.png" width="300" alt="Competition award">
 </div>
 
-
-
-
+<div align="center">
+  <img src="/assets/img/b2.png" width="300" alt="Competition award">
+</div>
 
 ## 📝 Publications
-1. Pan, Junlong & Li, Weifu & Liu, Liyuan & Jia, Kang & Liu, Tong & Chen, Fen. (2023). Variable Selection Using Deep Variational Information Bottleneck with Drop-Out-One Loss. Applied Sciences. 13. 3008. 10.3390/app13053008. 
-2. Qin Z, Li W, Wang Z, Pan J, Wang Z, Li Z, Wang G, Pan J, Liu F, Huang L, Tan L, Zhang L, Han H, Chen H, Jiang L, High-throughput characterization methods for Ni-based superalloys and phase prediction via deep learning, Journal of Materials Research and Technology, https://doi.org/10.1016/j.jmrt.2022.10.032.
-3. Pun, Z., Tian, X. & Gao, S. A general Seeds-Counting pipeline using deep-learning model. Pattern Anal Applic 27, 92 (2024). https://doi.org/10.1007/s10044-024-01304-w
-4. Zeonlung Pun, Xinyu Tian, Shan Gao, Methodological framework of automatic field-based plot extraction and maize emergence counting using UAV imagery and deep learning, Industrial Crops and Products, Volume 250, 2026, 123820, ISSN 0926-6690. 
-https://doi.org/10.1016/j.indcrop.2026.123820.
 
+1. **Pan, J.**, Li, W., Liu, L., Jia, K., Liu, T., & Chen, F. (2023). Variable Selection Using Deep Variational Information Bottleneck with Drop-Out-One Loss. *Applied Sciences*, 13, 3008.  
+   [https://doi.org/10.3390/app13053008](https://doi.org/10.3390/app13053008)
 
-- [Data Science Blog 1](https://www.zhihu.com/people/ji-cheng-43-99/posts)
-- [Data Science Blog 2](https://medium.com/me/stories/public)
-  
+2. Qin, Z., Li, W., Wang, Z., Pan, J., Wang, Z., Li, Z., Wang, G., Pan, J., Liu, F., Huang, L., Tan, L., Zhang, L., Han, H., Chen, H., & Jiang, L. (2022). High-throughput characterization methods for Ni-based superalloys and phase prediction via deep learning. *Journal of Materials Research and Technology*.  
+   [https://doi.org/10.1016/j.jmrt.2022.10.032](https://doi.org/10.1016/j.jmrt.2022.10.032)
+
+3. **Pun, Z.**, Tian, X., & Gao, S. (2024). A general seeds-counting pipeline using deep-learning model. *Pattern Analysis and Applications*, 27, 92.  
+   [https://doi.org/10.1007/s10044-024-01304-w](https://doi.org/10.1007/s10044-024-01304-w)
+
+4. **Pun, Z.**, Tian, X., & Gao, S. (2026). Methodological framework of automatic field-based plot extraction and maize emergence counting using UAV imagery and deep learning. *Industrial Crops and Products*, 250, 123820.  
+   [https://doi.org/10.1016/j.indcrop.2026.123820](https://doi.org/10.1016/j.indcrop.2026.123820)
+
+## 📚 Technical Writing & Blogs
+
+- [Data Science Blog – Zhihu](https://www.zhihu.com/people/ji-cheng-43-99/posts)
+- [Technical Articles – Medium](https://medium.com/me/stories/public)
+
 ## 💻 Demos
 
-![p2](https://github.com/ZeonlungPun/ZeonlungPun.github.io/assets/122013127/8e979cb9-258a-4464-a196-ff8caf9c6e93)
+![Project Demo 1](https://github.com/ZeonlungPun/ZeonlungPun.github.io/assets/122013127/8e979cb9-258a-4464-a196-ff8caf9c6e93)
 
-![p1](https://github.com/ZeonlungPun/ZeonlungPun.github.io/assets/122013127/95382926-4185-4820-8085-7efab71dff55)
+![Project Demo 2](https://github.com/ZeonlungPun/ZeonlungPun.github.io/assets/122013127/95382926-4185-4820-8085-7efab71dff55)
 
+## 🔬 Research Interests
 
+- Computer Vision and Applied Machine Learning
+- 3D Vision and Multi-view Geometry
+- Structure-from-Motion (SfM) and SLAM
+- 3D Gaussian Splatting (3DGS)
+- Object Detection, Tracking, and Recognition
+- Feature Selection and Optimization Algorithms
 
+## 📫 Contact
 
+Feel free to reach out for research collaboration, technical discussions, or PhD opportunities.
+
+- **GitHub:** [ZeonlungPun](https://github.com/ZeonlungPun)
