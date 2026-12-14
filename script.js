@@ -140,7 +140,7 @@ document.querySelector('#year').textContent = new Date().getFullYear();
   const norm = (h) => { const t = document.createElement('template'); t.innerHTML = h; return t.innerHTML.replace(/\s+/g, ' ').trim(); };
   const map = new Map(T.map(([en, zh]) => [norm(en), zh]));
   const items = $$('body *').flatMap(el => {
-    const zh = map.get(norm(el.innerHTML));
+    const zh = el.dataset.zh || map.get(norm(el.innerHTML));
     return zh ? [{ el, en: el.innerHTML, zh }] : [];
   });
 
