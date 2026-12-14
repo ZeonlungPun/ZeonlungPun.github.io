@@ -66,7 +66,7 @@ document.querySelector('#year').textContent = new Date().getFullYear();
     ["General seed-counting<br>pipeline", "通用種子<br>計數流程"],
     ["Built a practical seed-counting pipeline for multiple crop types. Used image tiling for small millet seeds and oriented detection for elongated rice grains, achieving counting errors below 5% for millet and rice, and below 3% for several other crops.", "構建適用於多種作物的種子計數流程：小米採用圖像切片，細長稻粒採用旋轉框檢測。小米與水稻計數誤差低於 5%，其他數種作物低於 3%。"],
     ["Orchard kiwi fruit counting<br>& yield estimation", "果園奇異果計數<br>與產量估計"],
-    ["Developed a video-based fruit-counting pipeline using YOLOv8 and DeepSORT to automatically count kiwi fruits in orchard footage. The system achieved over 90% accuracy compared with manual counting.", "使用 YOLOv8 與 DeepSORT 開發視頻果實計數流程，自動統計果園視頻中的獼猴桃，相較人工計數準確率超過 90%。"],
+    ["Developed a video-based fruit-counting pipeline using YOLOv8 and DeepSORT to automatically count kiwi fruits in orchard footage.", "使用 YOLOv8 與 DeepSORT 開發視頻果實計數流程，自動統計果園視頻中的奇異果。"],
     ["Machine learning for genomic selection", "基因組選擇中的機器學習"],
     ["Applied SHAP-based feature importance analysis to identify informative variables in high-dimensional genomic datasets, supporting more efficient model training and prediction.", "利用 SHAP 特徵重要性分析篩選高維基因組數據中的關鍵變量，提升模型訓練與預測效率。"],
     ["Optimization in crop breeding & biotechnology Q&A", "作物育種優化與生物技術問答"],
