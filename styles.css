@@ -17,3 +17,5 @@
 .about-text .lead    { font-size: 20px; }  /* 簡介首句 */
 .tag-list span,
 .skill-pills span    { font-size: 11px; }  /* 技術標籤 */
+
+.tag-left { top: 45%; left: 0; }
