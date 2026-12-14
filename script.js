@@ -82,7 +82,6 @@ document.querySelector('#year').textContent = new Date().getFullYear();
     ["Selected publications<span class=\"muted\">.</span>", "代表論文<span class=\"muted\">。</span>"],
     ["Peer-reviewed work across computer vision, machine learning, and applied data analysis.", "涵蓋計算機視覺、機器學習與應用數據分析的同行評審論文。"],
     ["JOURNAL", "期刊"],
-    ["Author names and bibliographic details are reproduced from the supplied CV; please verify the final author order and metadata before publishing.", "作者姓名與文獻信息摘自提供的簡歷；發佈前請核實作者順序與元數據。"],
     ["05 — CAREER", "05 — 職業經歷"],
     ["Experience &<br><span class=\"muted\">education.</span>", "工作與<br><span class=\"muted\">教育經歷。</span>"],
     ["WORK EXPERIENCE", "工作經歷"],
