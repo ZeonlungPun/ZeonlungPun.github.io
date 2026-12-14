@@ -18,3 +18,11 @@
 .tag-list span,
 .skill-pills span    { font-size: 11px; }  /* 技術標籤 */
 
+.hero-visual .portrait { width: min(280px, 65%); }  /* 照片大小 */
+.portrait img { object-position: center top; }      /* 裁切時優先保留頭部 */
+.tag-right { right: 0; top: 55%; }                  /* 新標籤位置 */
+
+@media (max-width: 620px) {
+  .hero-visual .portrait { width: min(220px, 62%); }
+  .tag-right { display: none; }
+}
