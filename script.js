@@ -20,7 +20,7 @@ document.querySelector('#year').textContent = new Date().getFullYear();
     ["Experience", "經歷"],
     ["Get in touch <span>↗</span>", "聯絡我 <span>↗</span>"],
     ["<span class=\"status-dot\"></span> OPEN TO RESEARCH COLLABORATION & PhD OPPORTUNITIES", "<span class=\"status-dot\"></span> 歡迎科研合作與博士研究機會"],
-    ["Building intelligent<br><span class=\"gradient-text\">vision systems.</span>", "打造智能<br><span class=\"gradient-text\">視覺系統。</span>"],
+    ["Building intelligent<br><span class=\"gradient-text\">vision systems.</span>", "打造智能<br><span class=\"gradient-text\">視覺系統</span>"],
     ["I’m ZeonLung Pun, an Algorithm Engineer working at the intersection of <strong>computer vision</strong>, <strong>machine learning</strong>, and real-world AI systems.", "我是潘駿龍，一名算法工程師，專注於<strong>計算機視覺</strong>、<strong>機器學習</strong>與實際 AI 系統的交叉領域。"],
     ["From field-based crop analysis to crowded classroom understanding, I turn machine learning research into practical computer vision applications.", "從田間作物分析到擁擠課堂理解，我致力於將機器學習研究轉化為實用的視覺應用。"],
     ["Explore my work <span>↘</span>", "查看我的項目 <span>↘</span>"],
