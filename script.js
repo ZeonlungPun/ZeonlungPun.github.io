@@ -104,7 +104,7 @@ document.querySelector('#year').textContent = new Date().getFullYear();
     ["Top 13.5% — Huawei Cup, Chinese Post-Graduate Mathematical Contest in Modeling", "「華為杯」中國研究生數學建模競賽前 13.5%"],
     ["Second Prize — National Undergraduate Electrical & Mathematical Modeling Competition", "全國大學生電工數學建模競賽二等獎"],
     ["06 — TOOLKIT", "06 — 技術棧"],
-    ["Tools of the trade<span class=\"muted\">.</span>", "常用工具<span class=\"muted\">。</span>"],
+    ["Tools of the trade<span class=\"muted\">.</span>", "常用工具<span class=\"muted\"></span>"],
     ["PROGRAMMING", "編程語言"],
     ["COMPUTER VISION", "計算機視覺"],
     ["ML & DEPLOYMENT", "機器學習與部署"],
