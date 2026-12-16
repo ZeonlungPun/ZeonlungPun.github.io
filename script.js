@@ -102,7 +102,7 @@ document.querySelector('#year').textContent = new Date().getFullYear();
     ["SELECTED AWARDS", "獲獎情況"],
     ["Top 30% — 2020,Mathematical Contest in Modeling (MCM)", "2020年美國大學生數學建模競賽（MCM）前 30%"],
     ["Top 13.5% — 2021,Huawei Cup, Chinese Post-Graduate Mathematical Contest in Modeling", "2021年「華為杯」中國研究生數學建模競賽前二等獎"],
-    ["Second Prize — 2021,National Undergraduate Electrical & Mathematical Modeling Competition", "2021年全國大學生電工盃數學建模競賽二等獎"],
+    ["Second Prize — 2020,National Undergraduate Electrical & Mathematical Modeling Competition", "2021年全國大學生電工盃數學建模競賽二等獎"],
     ["06 — TOOLKIT", "06 — 技術棧"],
     ["Tools of the trade<span class=\"muted\">.</span>", "常用工具<span class=\"muted\"></span>"],
     ["PROGRAMMING", "編程語言"],
